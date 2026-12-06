@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: Upload website over FTPS
         env:
-          FTP_HOST: ftp.cluster129.hosting.ovh.net
+          FTP_HOST: 'ftp.cluster129.hosting.ovh.net'
           FTP_PORT: '22'
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
