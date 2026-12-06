@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#087da4">
+    <meta name="description" content="Przykładowe wspomnienia do kroniki Ogólnopolskiego Spływu Rodzinnego.">
+    <title>Kronika — Ogólnopolski Spływ Rodzinny</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: ui-rounded, "Avenir Next", "Segoe UI", sans-serif;
+        color: #123d51;
+        background: #dff3f9;
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+
+      .page {
+        position: relative;
+        isolation: isolate;
+        min-height: 100vh;
+        min-height: 100svh;
+        overflow: hidden;
+        background: linear-gradient(160deg, #fff5d6 0%, #e6f5f9 36%, #a7ddec 100%);
+      }
+
+      .waves {
+        position: absolute;
+        z-index: -1;
+        inset: auto 0 0;
+        width: 100%;
+        height: 300px;
+      }
+
+      .layout {
+        width: min(1000px, 100%);
+        margin: auto;
+        padding: clamp(24px, 5vw, 72px) clamp(24px, 5vw, 72px) 140px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2.6rem, 5.2vw, 4.75rem);
+        font-weight: 850;
+        line-height: 1.07;
+        letter-spacing: -0.055em;
+        color: #bd4b20;
+      }
+
+      .intro {
+        max-width: 700px;
+        margin: 20px 0 32px;
+        font-size: clamp(1.05rem, 2vw, 1.25rem);
+        line-height: 1.6;
+      }
+
+      .examples {
+        display: grid;
+        gap: 20px;
+      }
+
+      .example {
+        border: 1px solid #eee8d7;
+        border-radius: 18px;
+        background: #f8f4e9;
+        color: #40545a;
+        box-shadow: 0 8px 28px #123d5108;
+        line-height: 1.7;
+      }
+
+      .example summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: clamp(22px, 4vw, 36px);
+        cursor: pointer;
+        list-style: none;
+      }
+
+      .example summary::-webkit-details-marker { display: none; }
+      .example summary::after {
+        content: "";
+        flex: 0 0 10px;
+        width: 10px;
+        height: 10px;
+        border-right: 2px solid #805334;
+        border-bottom: 2px solid #805334;
+        transform: rotate(45deg);
+      }
+      .example details[open] summary::after { transform: rotate(225deg); }
+      .example summary:focus-visible { outline: 3px solid #123d51; outline-offset: -5px; border-radius: 18px; }
+
+      .example h2 {
+        margin: 0;
+        color: #805334;
+        font-size: clamp(1.35rem, 3vw, 1.7rem);
+        line-height: 1.2;
+      }
+
+      .example-content { padding: 0 clamp(22px, 4vw, 36px) clamp(22px, 4vw, 36px); }
+      .example p { margin: 0 0 1em; }
+      .example p:last-child { margin-bottom: 0; }
+
+      .actions {
+        display: grid;
+        gap: 12px;
+        margin-top: 32px;
+      }
+
+      .action-link {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        min-height: 64px;
+        padding: 18px 22px;
+        border: 2px solid #566a70;
+        border-radius: 18px;
+        background: #e2e8e8;
+        color: #263f46;
+        font-size: 1rem;
+        font-weight: 750;
+        line-height: 1.4;
+        text-decoration: none;
+        box-shadow: 0 4px 0 #566a70;
+      }
+
+      .action-link:first-child {
+        background: #805334;
+        border-color: #5f3b25;
+        color: #fff;
+        box-shadow: 0 4px 0 #5f3b25;
+      }
+
+      .action-link::after { content: "\2192"; font-size: 1.4rem; }
+      .action-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .action-link:focus-visible { outline: 3px solid #123d51; outline-offset: 5px; }
+
+      @media (max-width: 380px) {
+        .layout { padding-right: 20px; padding-left: 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <svg class="waves" viewBox="0 0 1440 500" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#81cfdf" d="M0 100C180 0 320 210 540 110S880 0 1080 90 1310 180 1440 80V500H0Z"/>
+        <path fill="#39b2ce" d="M0 185C190 280 350 95 560 185S900 290 1110 180 1320 150 1440 200V500H0Z"/>
+        <path fill="#1193b6" d="M0 285C220 175 350 340 580 280S940 200 1150 285 1330 310 1440 265V500H0Z"/>
+        <path fill="#087da4" d="M0 380C210 285 385 435 650 365S1020 325 1220 380 1360 375 1440 350V500H0Z"/>
+        <path d="M0 382C210 287 385 437 650 367S1020 327 1220 382 1360 377 1440 352" fill="none" stroke="#b8eef0" stroke-opacity=".35" stroke-width="2"/>
+      </svg>
+
+      <div class="layout">
+        <header>
+          <h1>Kronika OSR</h1>
+          <p class="intro">Poniżej znajdziesz kilka wpisów, które potraktuj
+          jako zachętę oraz inspirację do podzielenia się swoim wpisem do
+          kroniki. :)</p>
+        </header>
+
+        <section class="examples" aria-label="Przykładowe wpisy do kroniki">
+          <article class="example">
+            <details>
+            <summary><h2>Czarek Gawron</h2></summary>
+            <div class="example-content">
+            <p>Czarna Hańcza 2002 - mgliste wspomnienia z perspektywy pięciolatka. Wierzcie lub nie, ale pomimo mojego ówczesnego wieku, naprawdę dużo stamtąd pamiętam.</p>
+            <p>Przyjeżdżamy na spływ - biwak nad Jeziorem Wigry. Spanie w namiocie i wszystkie biwakowe rzeczy to dla mnie nowość. Jednocześnie wydawało się to takie naturalne i oczywiste, bo przecież rodzice nas tu przywieźli z całym sprzętem i wszyscy wokół robią tak samo.</p>
+            <p>Są też nowi ludzie - ciocie i wujki o różnych pseudonimach, nowi koledzy i koleżanki.<br>
+            Poznaję Witka, z którym pływamy do dziś. Poznaję Maksa, Czarka, Marcina i wszystkich po kolei. Wreszcie - poznaję też dżem morelowy od cioci Oli Jarząbkowej.</p>
+            <p>Jednym z najpiękniejszych wspomnień jest dla mnie pierwszy etap przez Jezioro Wigry. Mama pewnie nie podzieliłaby moich odczuć, bo musiała wiosłować przez jezioro pod wiatr. A ja pamiętam jak dziś - jak siedzę w kajaku z połową wiosła (roboczo nazywaną pagajem) i czasem wspieram mamę. Fale rozbijają się o dziób kajaka, wiatr nie odpuszcza. W pewnym momencie rozkładam się wygodnie na przednim siedzeniu i wsuwam nogi głębiej w kajak. Mam 5 lat, więc jeśli chodzi o ilość miejsca to jest naprawdę luksusowo. Miarowo kołysany ruchami kajaka na boki i charakterystycznym dźwiękiem wiosła mamy, odpływam w drzemkę. Ciężko stwierdzić jak długi i głęboki był to sen, ale wiem na pewno, że jest to jedno z przyjemniejszych głębokich wspomnień z dzieciństwa. Takich drzemek było potem pewnie mnóstwo, ale to była ta pierwsza. Gdybym mógł, znów “przyciąłbym komara” w kajaku na przednim siedzeniu. Niestety, zazwyczaj pływam dziś w roli sternika. A i nogi mi nieco urosły.</p>
+            <p>Te pierwsze dwa spływy na Czarnej Hańczy to w ogóle głębia wspomnień. Lubię do nich wracać. Był przecież chrzest i wujek Finezja, który zamienił się w Neptuna. Były kaskady wodne ze skarpy na Bindużce, piaszczysta skarpa we Frąckach, szerszenie Pod Dębami i niesamowite śluzy na Kanale Augustowskim. A - no i oczywiście jagodzianki!</p>
+            <p>Nie wiem co w tym czasie robili dorośli, ale mam nadzieję, że bawili się równie dobrze, jak my.</p>
+            </div>
+            </details>
+          </article>
+
+          <article class="example">
+            <details>
+            <summary><h2>Maks Drak-Czerwiński</h2></summary>
+            <div class="example-content">
+            <p>Konkretne wspomnienie, jakie mam i które jest dla mnie ważne, kanoniczne, to wielka tratwa. Była to końcówka jednego ze spływów, chyba Niemen. Nie mogę sobie przypomnieć gdzie i kiedy dokładnie, ale to w sumie nie jest wcale istotne.</p>
+            <p>Po dwóch tygodniach spływania mniejszą rzeczką wpłynęliśmy na tę wielką rzekę, która była szeroka na jakieś 200-300 metrów. Poczekaliśmy na wszystkich, żeby zbić się w jedną kupę, było jeszcze nie aż tak późno, a na północy w lato dzień długi. W pewnym momencie, organicznie, osady zaczęły spinać się cumkami i powstała jedna, wielka tratwa. Dwuosobowych kanad i kajaków było około czterdziestu, poza tym wokół krążyły wolne elektrony górskich jedynek i pływających dzieciaków. Pamiętam, że nurkowaliśmy pod kajakami i wypływaliśmy z drugiej strony, ku zgrozie niektórych cioć i wujków. Pamiętam, że na dwóch czy trzech kanadach zostały odpalone kuchenki gazowe i smażono naleśniki dla bieżącej konsumpcji. Na kilku osadach wyciągnięto gitary i inne instrumenty i przygrywano coś, można było dołączać i śpiewać.</p>
+            <p>Pamiętam tę atmosferę, nie chciałem nigdy dopływać do biwaku, nie chciałem, aby ten dzień się skończył, chciałem kontynuować to spływanie, z nurtem rzeki, która pchała nas do przodu. Otoczeni wodą, piaskiem, ciałem rzeki, wszystkim co w tej rzece żyje, roślinami na brzegach, nawigowaliśmy mniej więcej kierunek płynięcia, jedynie korygując to gdzie nas niesie, tak aby ominąć filary mostów i brzegi.</p>
+            <p>To jedno ze wspomnień, które jakoś noszę w sobie i jest dla mnie punktem odniesienia, poczuciem prawdziwej wolności, bliskości z naturą, wspólnotowego przebywania w gronie przyjaciół i kajakowej rodziny. Spływając tratwą robi się coś co się wymyka współczesnemu światu technologii, wzrostu i przetwarzaniu świata, po prostu się spływa i się jest razem.</p>
+            </div>
+            </details>
+          </article>
+
+          <article class="example">
+            <details>
+            <summary><h2>Martyna Budzińska</h2></summary>
+            <div class="example-content">
+            <p>Cześć! Tu Martyna od Budzików.</p>
+            <p>Trochę czasu minęło od mojego ostatniego spływu rodzinnego, lecz wspomnienia żyją, a tęsknota za tamtymi chwilami wciąż wraca. Może nie tyle opowiem konkretne wspomnienie, co nakreślę ogólny obraz jaki mi został:<br>
+            wycieczki do sklepu spożywczego, które były niemałą atrakcją i zajmowały nieraz połowę dnia,<br>
+            suszenie mokrych śpiworów przy ognisku,<br>
+            godziny wyznaczane przy ognisku dla konkretnych grup wiekowych,<br>
+            kisiel o smaku coli,<br>
+            chrzciny - całowanie Posejdona w stopę i jedzenie najohydniejszej zupy,<br>
+            łapanie żab,<br>
+            zabawa w granat i rzucanie się na podłogę w sklepie spożywczym,<br>
+            długie godziny na wodzie w kajaku gdzie ręcę mi marzły i pupa drętwiała.<br>
+            Ale najbardziej co pamiętam to natura, swoboda, ludzie i błogość.</p>
+            </div>
+            </details>
+          </article>
+        </section>
+
+        <nav class="actions" aria-label="Linki kroniki">
+          <a class="action-link" href="https://docs.google.com/forms/d/e/1FAIpQLSewmWcQDCyI0SZobhbdPQFlu4BC2dwwK3l5et6iR_IjpsX5MA/viewform?pli=1">Dodaj wpis do kroniki</a>
+          <a class="action-link" href="index.html">Wróć do strony głównej</a>
+        </nav>
+      </div>
+    </main>
+  </body>
+</html>
